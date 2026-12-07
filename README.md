@@ -1,5 +1,7 @@
-## Hi there 👋
+# Krishiv Thakkar
+Computer Science undergraduate at the University of Wisconsin-Madison, interested in software engineering, systems programming, scientific computing, and emerging technologies.
 
+kjthakkar@wisc.edu
 <!--
 **krishivjthakkar/krishivjthakkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
